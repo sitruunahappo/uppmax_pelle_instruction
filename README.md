@@ -1,3 +1,7 @@
+The repo has been moved to https://codeberg.org/kunihiro/UPPMAX_for_LT
+As I have graduated so I have time (aka unemployment) to reconstruct the text, but future updates will only be uploaded to the new repo
+
+---
 # Current status: WIP
 
 Chapters progress:
